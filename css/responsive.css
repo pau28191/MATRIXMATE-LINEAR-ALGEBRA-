@@ -1,0 +1,99 @@
+@media (max-width: 1180px) {
+  .page-content { padding-right: 30px; padding-left: 30px; }
+  .topbar { padding: 0 30px; }
+  .operation-options { grid-template-columns: repeat(3, 1fr); }
+  .operation-option { height: 57px; }
+  .matrix-editors { grid-template-columns: minmax(0, 1fr) 16px minmax(0, 1fr); gap: 5px; }
+  .matrix-card { padding-right: 9px; padding-left: 9px; }
+  .matrix-cell { width: 37px; }
+}
+
+@media (max-width: 900px) {
+  .sidebar { width: 205px; padding-right: 13px; padding-left: 13px; }
+  .main-area { margin-left: 205px; }
+  .page-content { padding: 30px 22px 25px; }
+  .topbar { padding: 0 22px; }
+  .calculator-layout { grid-template-columns: minmax(0, 1fr); }
+  .result-column { display: grid; grid-template-columns: minmax(0, 1fr) minmax(180px, .65fr); align-items: start; gap: 10px; }
+  .result-card { min-height: 0; }
+  .result-empty { min-height: 210px; }
+  .tip-card { margin-top: 0; }
+  .welcome-art { margin-right: -10px; transform: scale(.88); transform-origin: right center; }
+}
+
+@media (max-width: 650px) {
+  .sidebar { position: sticky; inset: 0 0 auto; width: 100%; height: auto; padding: 10px 13px 8px; border-right: 0; border-bottom: 1px solid var(--border); }
+  .brand { padding: 0 2px; font-size: 16px; }
+  .brand-mark { width: 27px; height: 27px; padding: 6px; }
+  .brand small { margin-top: 3px; font-size: 7px; }
+  .sidebar-label, .sidebar-settings, .sidebar-bottom { display: none; }
+  .side-nav { display: flex; gap: 5px; margin-top: 9px; overflow-x: auto; scrollbar-width: none; }
+  .side-nav::-webkit-scrollbar { display: none; }
+  .nav-link { height: 32px; flex: 0 0 auto; padding: 0 10px; gap: 6px; font-size: 9px; }
+  .nav-icon { font-size: 13px; }
+  .main-area { margin-left: 0; }
+  .topbar { height: 48px; padding: 0 14px; }
+  .topbar-note, .profile-chip { display: none; }
+  .topbar-actions { gap: 6px; }
+  .icon-button { width: 30px; height: 30px; }
+  .page-content { padding: 24px 14px 22px; }
+  .welcome-section { min-height: 128px; padding-right: 0; }
+  h1 { max-width: 260px; font-size: 27px; }
+  .welcome-copy { max-width: 245px; font-size: 10px; }
+  .welcome-art { position: absolute; right: -33px; bottom: -5px; width: 145px; opacity: .8; transform: scale(.75); }
+  .eyebrow { font-size: 7px; }
+  .quick-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin: 8px 0 33px; }
+  .stat-card { min-width: 0; flex-direction: column; align-items: flex-start; gap: 7px; padding: 9px; }
+  .stat-icon { width: 27px; height: 27px; font-size: 13px; }
+  .stat-card strong { font-size: 8px; }
+  .stat-card small { font-size: 7px; line-height: 1.3; }
+  .content-section { margin-bottom: 36px; }
+  .section-heading { align-items: flex-start; margin-bottom: 13px; }
+  .section-heading h2 { font-size: 19px; }
+  .section-heading p { max-width: 260px; font-size: 9px; }
+  .section-tag { padding: 5px 7px; font-size: 7px; }
+  .calculator-layout { gap: 12px; }
+  .operation-card { padding: 13px 11px; }
+  .operation-options { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .operation-option { height: 53px; font-size: 8px; }
+  .matrix-editors { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .operator-divider { display: none; }
+  .matrix-card { padding: 13px 11px 10px; }
+  .matrix-input-wrap { min-height: 93px; }
+  .matrix-cell { width: 43px; height: 33px; }
+  .calculator-actions { gap: 6px; }
+  .button { min-height: 34px; padding: 0 10px; font-size: 9px; }
+  .button-primary { min-width: 112px; }
+  .result-column { grid-template-columns: minmax(0, 1fr); }
+  .result-card { padding: 15px 13px; }
+  .result-empty { min-height: 195px; }
+  .tip-card { margin-top: 0; }
+  .formula-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .formula-card { min-height: 157px; padding: 10px; }
+  .formula-equation { font-size: 16px; }
+  .formula-card p { font-size: 8px; }
+  .formula-example { font-size: 8px; }
+  .history-item { grid-template-columns: minmax(0, 1fr) auto; gap: 6px; }
+  .history-answer { display: none; }
+  .history-actions button { font-size: 7px; }
+  .page-footer { flex-wrap: wrap; justify-content: center; text-align: center; gap: 7px 14px; }
+  .page-footer > span:nth-child(2) { order: 3; width: 100%; }
+  .footer-course { font-size: 7px; }
+  .mati-launcher { right: 13px; bottom: 13px; padding: 6px 10px 6px 6px; }
+  .launcher-mascot { width: 34px; height: 34px; }
+  .chat-panel { right: 10px; bottom: 70px; width: calc(100vw - 20px); height: min(550px, calc(100dvh - 90px)); }
+  .toast-region { top: 57px; right: 10px; }
+}
+
+@media (max-width: 370px) {
+  .nav-link { padding: 0 7px; font-size: 8px; }
+  .nav-icon { display: none; }
+  .formula-grid { grid-template-columns: 1fr; }
+  .formula-card { min-height: auto; }
+  .formula-card p { min-height: 0; }
+  .welcome-art { opacity: .48; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
